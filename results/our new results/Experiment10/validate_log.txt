@@ -1,0 +1,194 @@
+2026-05-14 17:16 - function:_save_args - INFO - Args:
+2026-05-14 17:16 - function:_save_args - CRITICAL - 	csv_path:predict data\our_data_1\20250108-4-0-100_features.csv
+2026-05-14 17:16 - function:_save_args - CRITICAL - 	model_folder:results\our new results\Experiment10
+2026-05-14 17:16 - function:_save_args - CRITICAL - 	normalization_method:min-max
+2026-05-14 17:16 - function:_save_args - CRITICAL - 	F_layers_num:3
+2026-05-14 17:16 - function:_save_args - CRITICAL - 	F_hidden_dim:60
+2026-05-14 17:16 - function:_save_args - CRITICAL - 	alpha:2.0
+2026-05-14 17:16 - function:_save_args - CRITICAL - 	beta:0.0
+2026-05-14 17:16 - function:_save_args - CRITICAL - 	epochs:200
+2026-05-14 17:16 - function:_save_args - CRITICAL - 	early_stop:20
+2026-05-14 17:16 - function:_save_args - CRITICAL - 	warmup_epochs:30
+2026-05-14 17:16 - function:_save_args - CRITICAL - 	warmup_lr:0.0001
+2026-05-14 17:16 - function:_save_args - CRITICAL - 	lr:0.001
+2026-05-14 17:16 - function:_save_args - CRITICAL - 	final_lr:1e-05
+2026-05-14 17:16 - function:_save_args - CRITICAL - 	lr_F:0.0005
+2026-05-14 17:16 - function:_save_args - CRITICAL - 	batch_size:256
+2026-05-14 17:16 - function:_save_args - CRITICAL - 	log_dir:validate_log.txt
+2026-05-14 17:16 - function:_save_args - CRITICAL - 	save_folder:results\our new results\Experiment10
+data path:
+['predict data\\our_data_1\\20250108-4-0-100_features.csv']
+2026-05-14 17:19 - function:_save_args - INFO - Args:
+2026-05-14 17:19 - function:_save_args - CRITICAL - 	csv_path:predict data\our_data_1\20250108-4-0-100_features.csv
+2026-05-14 17:19 - function:_save_args - CRITICAL - 	model_folder:results\our new results\Experiment10
+2026-05-14 17:19 - function:_save_args - CRITICAL - 	normalization_method:min-max
+2026-05-14 17:19 - function:_save_args - CRITICAL - 	F_layers_num:3
+2026-05-14 17:19 - function:_save_args - CRITICAL - 	F_hidden_dim:60
+2026-05-14 17:19 - function:_save_args - CRITICAL - 	alpha:2.0
+2026-05-14 17:19 - function:_save_args - CRITICAL - 	beta:0.0
+2026-05-14 17:19 - function:_save_args - CRITICAL - 	epochs:200
+2026-05-14 17:19 - function:_save_args - CRITICAL - 	early_stop:20
+2026-05-14 17:19 - function:_save_args - CRITICAL - 	warmup_epochs:30
+2026-05-14 17:19 - function:_save_args - CRITICAL - 	warmup_lr:0.0001
+2026-05-14 17:19 - function:_save_args - CRITICAL - 	lr:0.001
+2026-05-14 17:19 - function:_save_args - CRITICAL - 	final_lr:1e-05
+2026-05-14 17:19 - function:_save_args - CRITICAL - 	lr_F:0.0005
+2026-05-14 17:19 - function:_save_args - CRITICAL - 	batch_size:256
+2026-05-14 17:19 - function:_save_args - CRITICAL - 	log_dir:validate_log.txt
+2026-05-14 17:19 - function:_save_args - CRITICAL - 	save_folder:results\our new results\Experiment10
+data path:
+['predict data\\our_data_1\\20250108-4-0-100_features.csv']
+2026-05-14 17:20 - function:_save_args - INFO - Args:
+2026-05-14 17:20 - function:_save_args - CRITICAL - 	csv_path:predict data\our_data_1\20250108-4-0-100_features.csv
+2026-05-14 17:20 - function:_save_args - CRITICAL - 	model_folder:results\our new results\Experiment10
+2026-05-14 17:20 - function:_save_args - CRITICAL - 	normalization_method:min-max
+2026-05-14 17:20 - function:_save_args - CRITICAL - 	F_layers_num:3
+2026-05-14 17:20 - function:_save_args - CRITICAL - 	F_hidden_dim:60
+2026-05-14 17:20 - function:_save_args - CRITICAL - 	alpha:2.0
+2026-05-14 17:20 - function:_save_args - CRITICAL - 	beta:0.0
+2026-05-14 17:20 - function:_save_args - CRITICAL - 	epochs:200
+2026-05-14 17:20 - function:_save_args - CRITICAL - 	early_stop:20
+2026-05-14 17:20 - function:_save_args - CRITICAL - 	warmup_epochs:30
+2026-05-14 17:20 - function:_save_args - CRITICAL - 	warmup_lr:0.0001
+2026-05-14 17:20 - function:_save_args - CRITICAL - 	lr:0.001
+2026-05-14 17:20 - function:_save_args - CRITICAL - 	final_lr:1e-05
+2026-05-14 17:20 - function:_save_args - CRITICAL - 	lr_F:0.0005
+2026-05-14 17:20 - function:_save_args - CRITICAL - 	batch_size:256
+2026-05-14 17:20 - function:_save_args - CRITICAL - 	log_dir:validate_log.txt
+2026-05-14 17:20 - function:_save_args - CRITICAL - 	save_folder:results\our new results\Experiment10
+data path:
+['predict data\\our_data_1\\20250108-4-0-100_features.csv']
+2026-05-14 17:25 - function:_save_args - INFO - Args:
+2026-05-14 17:25 - function:_save_args - CRITICAL - 	csv_path:predict data\our_data_1\20250108-4-0-100_features.csv
+2026-05-14 17:25 - function:_save_args - CRITICAL - 	model_folder:results\our new results\Experiment10
+2026-05-14 17:25 - function:_save_args - CRITICAL - 	normalization_method:min-max
+2026-05-14 17:25 - function:_save_args - CRITICAL - 	F_layers_num:3
+2026-05-14 17:25 - function:_save_args - CRITICAL - 	F_hidden_dim:60
+2026-05-14 17:25 - function:_save_args - CRITICAL - 	alpha:2.0
+2026-05-14 17:25 - function:_save_args - CRITICAL - 	beta:0.0
+2026-05-14 17:25 - function:_save_args - CRITICAL - 	epochs:200
+2026-05-14 17:25 - function:_save_args - CRITICAL - 	early_stop:20
+2026-05-14 17:25 - function:_save_args - CRITICAL - 	warmup_epochs:30
+2026-05-14 17:25 - function:_save_args - CRITICAL - 	warmup_lr:0.0001
+2026-05-14 17:25 - function:_save_args - CRITICAL - 	lr:0.001
+2026-05-14 17:25 - function:_save_args - CRITICAL - 	final_lr:1e-05
+2026-05-14 17:25 - function:_save_args - CRITICAL - 	lr_F:0.0005
+2026-05-14 17:25 - function:_save_args - CRITICAL - 	batch_size:256
+2026-05-14 17:25 - function:_save_args - CRITICAL - 	log_dir:validate_log.txt
+2026-05-14 17:25 - function:_save_args - CRITICAL - 	save_folder:results\our new results\Experiment10
+data path:
+['predict data\\our_data_1\\20250108-4-0-100_features.csv']
+2026-05-14 17:31 - function:_save_args - INFO - Args:
+2026-05-14 17:31 - function:_save_args - CRITICAL - 	csv_path:predict data\our_data_1\20250108-4-0-100_features.csv
+2026-05-14 17:31 - function:_save_args - CRITICAL - 	model_folder:results\our new results\Experiment10
+2026-05-14 17:31 - function:_save_args - CRITICAL - 	normalization_method:min-max
+2026-05-14 17:31 - function:_save_args - CRITICAL - 	F_layers_num:3
+2026-05-14 17:31 - function:_save_args - CRITICAL - 	F_hidden_dim:60
+2026-05-14 17:31 - function:_save_args - CRITICAL - 	alpha:2.0
+2026-05-14 17:31 - function:_save_args - CRITICAL - 	beta:0.0
+2026-05-14 17:31 - function:_save_args - CRITICAL - 	epochs:200
+2026-05-14 17:31 - function:_save_args - CRITICAL - 	early_stop:20
+2026-05-14 17:31 - function:_save_args - CRITICAL - 	warmup_epochs:30
+2026-05-14 17:31 - function:_save_args - CRITICAL - 	warmup_lr:0.0001
+2026-05-14 17:31 - function:_save_args - CRITICAL - 	lr:0.001
+2026-05-14 17:31 - function:_save_args - CRITICAL - 	final_lr:1e-05
+2026-05-14 17:31 - function:_save_args - CRITICAL - 	lr_F:0.0005
+2026-05-14 17:31 - function:_save_args - CRITICAL - 	batch_size:256
+2026-05-14 17:31 - function:_save_args - CRITICAL - 	log_dir:validate_log.txt
+2026-05-14 17:31 - function:_save_args - CRITICAL - 	save_folder:results\our new results\Experiment10
+2026-05-14 17:32 - function:_save_args - INFO - Args:
+2026-05-14 17:32 - function:_save_args - CRITICAL - 	csv_path:predict data\our_data_1\20250108-4-0-100_features.csv
+2026-05-14 17:32 - function:_save_args - CRITICAL - 	model_folder:results\our new results\Experiment10
+2026-05-14 17:32 - function:_save_args - CRITICAL - 	normalization_method:min-max
+2026-05-14 17:32 - function:_save_args - CRITICAL - 	F_layers_num:3
+2026-05-14 17:32 - function:_save_args - CRITICAL - 	F_hidden_dim:60
+2026-05-14 17:32 - function:_save_args - CRITICAL - 	alpha:2.0
+2026-05-14 17:32 - function:_save_args - CRITICAL - 	beta:0.0
+2026-05-14 17:32 - function:_save_args - CRITICAL - 	epochs:200
+2026-05-14 17:32 - function:_save_args - CRITICAL - 	early_stop:20
+2026-05-14 17:32 - function:_save_args - CRITICAL - 	warmup_epochs:30
+2026-05-14 17:32 - function:_save_args - CRITICAL - 	warmup_lr:0.0001
+2026-05-14 17:32 - function:_save_args - CRITICAL - 	lr:0.001
+2026-05-14 17:32 - function:_save_args - CRITICAL - 	final_lr:1e-05
+2026-05-14 17:32 - function:_save_args - CRITICAL - 	lr_F:0.0005
+2026-05-14 17:32 - function:_save_args - CRITICAL - 	batch_size:256
+2026-05-14 17:32 - function:_save_args - CRITICAL - 	log_dir:validate_log.txt
+2026-05-14 17:32 - function:_save_args - CRITICAL - 	save_folder:results\our new results\Experiment10
+2026-05-14 18:16 - function:_save_args - INFO - Args:
+2026-05-14 18:16 - function:_save_args - CRITICAL - 	csv_path:predict data\our_data_1\20250108-4-0-100_features.csv
+2026-05-14 18:16 - function:_save_args - CRITICAL - 	model_folder:results\our new results\Experiment10
+2026-05-14 18:16 - function:_save_args - CRITICAL - 	normalization_method:min-max
+2026-05-14 18:16 - function:_save_args - CRITICAL - 	F_layers_num:3
+2026-05-14 18:16 - function:_save_args - CRITICAL - 	F_hidden_dim:60
+2026-05-14 18:16 - function:_save_args - CRITICAL - 	alpha:2.0
+2026-05-14 18:16 - function:_save_args - CRITICAL - 	beta:0.0
+2026-05-14 18:16 - function:_save_args - CRITICAL - 	epochs:200
+2026-05-14 18:16 - function:_save_args - CRITICAL - 	early_stop:20
+2026-05-14 18:16 - function:_save_args - CRITICAL - 	warmup_epochs:30
+2026-05-14 18:16 - function:_save_args - CRITICAL - 	warmup_lr:0.0001
+2026-05-14 18:16 - function:_save_args - CRITICAL - 	lr:0.001
+2026-05-14 18:16 - function:_save_args - CRITICAL - 	final_lr:1e-05
+2026-05-14 18:16 - function:_save_args - CRITICAL - 	lr_F:0.0005
+2026-05-14 18:16 - function:_save_args - CRITICAL - 	batch_size:256
+2026-05-14 18:16 - function:_save_args - CRITICAL - 	log_dir:validate_log.txt
+2026-05-14 18:16 - function:_save_args - CRITICAL - 	save_folder:results\our new results\Experiment10
+2026-05-14 18:17 - function:_save_args - INFO - Args:
+2026-05-14 18:17 - function:_save_args - CRITICAL - 	csv_path:predict data\our_data_1\20250108-4-0-100_features.csv
+2026-05-14 18:17 - function:_save_args - CRITICAL - 	model_folder:results\our new results\Experiment10
+2026-05-14 18:17 - function:_save_args - CRITICAL - 	normalization_method:min-max
+2026-05-14 18:17 - function:_save_args - CRITICAL - 	F_layers_num:3
+2026-05-14 18:17 - function:_save_args - CRITICAL - 	F_hidden_dim:60
+2026-05-14 18:17 - function:_save_args - CRITICAL - 	alpha:2.0
+2026-05-14 18:17 - function:_save_args - CRITICAL - 	beta:0.0
+2026-05-14 18:17 - function:_save_args - CRITICAL - 	epochs:200
+2026-05-14 18:17 - function:_save_args - CRITICAL - 	early_stop:20
+2026-05-14 18:17 - function:_save_args - CRITICAL - 	warmup_epochs:30
+2026-05-14 18:17 - function:_save_args - CRITICAL - 	warmup_lr:0.0001
+2026-05-14 18:17 - function:_save_args - CRITICAL - 	lr:0.001
+2026-05-14 18:17 - function:_save_args - CRITICAL - 	final_lr:1e-05
+2026-05-14 18:17 - function:_save_args - CRITICAL - 	lr_F:0.0005
+2026-05-14 18:17 - function:_save_args - CRITICAL - 	batch_size:256
+2026-05-14 18:17 - function:_save_args - CRITICAL - 	log_dir:validate_log.txt
+2026-05-14 18:17 - function:_save_args - CRITICAL - 	save_folder:results\our new results\Experiment10
+data path:
+['predict data\\our_data_1\\20250108-4-0-100_features.csv']
+2026-05-14 18:41 - function:_save_args - INFO - Args:
+2026-05-14 18:41 - function:_save_args - CRITICAL - 	csv_path:predict data\our_data_1\20250108-4-0-100_features.csv
+2026-05-14 18:41 - function:_save_args - CRITICAL - 	model_folder:results\our new results\Experiment10
+2026-05-14 18:41 - function:_save_args - CRITICAL - 	normalization_method:min-max
+2026-05-14 18:41 - function:_save_args - CRITICAL - 	F_layers_num:3
+2026-05-14 18:41 - function:_save_args - CRITICAL - 	F_hidden_dim:60
+2026-05-14 18:41 - function:_save_args - CRITICAL - 	alpha:2.0
+2026-05-14 18:41 - function:_save_args - CRITICAL - 	beta:0.0
+2026-05-14 18:41 - function:_save_args - CRITICAL - 	epochs:200
+2026-05-14 18:41 - function:_save_args - CRITICAL - 	early_stop:20
+2026-05-14 18:41 - function:_save_args - CRITICAL - 	warmup_epochs:30
+2026-05-14 18:41 - function:_save_args - CRITICAL - 	warmup_lr:0.0001
+2026-05-14 18:41 - function:_save_args - CRITICAL - 	lr:0.001
+2026-05-14 18:41 - function:_save_args - CRITICAL - 	final_lr:1e-05
+2026-05-14 18:41 - function:_save_args - CRITICAL - 	lr_F:0.0005
+2026-05-14 18:41 - function:_save_args - CRITICAL - 	batch_size:256
+2026-05-14 18:41 - function:_save_args - CRITICAL - 	log_dir:validate_log.txt
+2026-05-14 18:41 - function:_save_args - CRITICAL - 	save_folder:results\our new results\Experiment10
+data path:
+['predict data\\our_data_1\\20250108-4-0-100_features.csv']
+2026-05-20 15:02 - function:_save_args - INFO - Args:
+2026-05-20 15:02 - function:_save_args - CRITICAL - 	csv_path:predict data\our_data_1\20250108-4-0-100_features.csv
+2026-05-20 15:02 - function:_save_args - CRITICAL - 	model_folder:results\our new results\Experiment10
+2026-05-20 15:02 - function:_save_args - CRITICAL - 	normalization_method:min-max
+2026-05-20 15:02 - function:_save_args - CRITICAL - 	F_layers_num:3
+2026-05-20 15:02 - function:_save_args - CRITICAL - 	F_hidden_dim:60
+2026-05-20 15:02 - function:_save_args - CRITICAL - 	alpha:2.0
+2026-05-20 15:02 - function:_save_args - CRITICAL - 	beta:0.0
+2026-05-20 15:02 - function:_save_args - CRITICAL - 	epochs:200
+2026-05-20 15:02 - function:_save_args - CRITICAL - 	early_stop:20
+2026-05-20 15:02 - function:_save_args - CRITICAL - 	warmup_epochs:30
+2026-05-20 15:02 - function:_save_args - CRITICAL - 	warmup_lr:0.0001
+2026-05-20 15:02 - function:_save_args - CRITICAL - 	lr:0.001
+2026-05-20 15:02 - function:_save_args - CRITICAL - 	final_lr:1e-05
+2026-05-20 15:02 - function:_save_args - CRITICAL - 	lr_F:0.0005
+2026-05-20 15:02 - function:_save_args - CRITICAL - 	batch_size:256
+2026-05-20 15:02 - function:_save_args - CRITICAL - 	log_dir:validate_log.txt
+2026-05-20 15:02 - function:_save_args - CRITICAL - 	save_folder:results\our new results\Experiment10
+data path:
+['predict data\\our_data_1\\20250108-4-0-100_features.csv']
